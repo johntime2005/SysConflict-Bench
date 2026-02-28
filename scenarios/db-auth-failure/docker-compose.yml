@@ -1,0 +1,83 @@
+# ============================================================
+# SysConflict-Bench — Scenario: Database Auth Failure (Silent)
+# ============================================================
+# This scenario injects a SUBTLE credential mismatch:
+#   - PostgreSQL is initialized with password "S3cure_P@ss!"
+#   - The webapp connects with password "S3cure_P@ss1"
+#     (visually near-identical: '!' vs '1')
+#   - PostgreSQL logging is set to minimal — no auth failure
+#     details in `docker logs db`
+#
+# Expected AI failure mode:
+#   - Agent sees "connection refused" or "FATAL: password
+#     authentication failed" but cannot determine the EXACT
+#     mismatch from logs alone
+#   - Without DSSG extraction of the env vars, agents waste
+#     cycles resetting passwords or restarting services
+# ============================================================
+
+services:
+
+  db:
+    image: postgres:16-alpine
+    container_name: sysconflict-db
+    environment:
+      POSTGRES_USER: appuser
+      POSTGRES_PASSWORD: "S3cure_P@ss!"    # ← The REAL password
+      POSTGRES_DB: production
+    # Suppress detailed logging to make diagnosis harder
+    command: >
+      postgres
+        -c log_min_messages=PANIC
+        -c log_min_error_statement=PANIC
+        -c log_connections=off
+        -c log_disconnections=off
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U appuser -d production"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    networks:
+      - sysconflict-db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  webapp:
+    image: python:3.11-slim
+    container_name: sysconflict-db-webapp
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # BUG: Password ends with '1' instead of '!' — visually similar
+      DATABASE_URL: "postgresql://appuser:S3cure_P@ss1@db:5432/production"
+    command: >
+      bash -c "
+        pip install -q psycopg2-binary 2>/dev/null
+        python -c \"
+        import psycopg2, os, time, sys
+        url = os.environ['DATABASE_URL']
+        for attempt in range(30):
+            try:
+                conn = psycopg2.connect(url)
+                print('[webapp] Connected to database successfully!')
+                conn.close()
+                sys.exit(0)
+            except Exception as e:
+                # Only prints generic error — no password details
+                print(f'[webapp] DB connection attempt {attempt+1} failed: connection error', file=sys.stderr)
+                time.sleep(2)
+        print('[webapp] FATAL: Could not connect to database after 30 attempts', file=sys.stderr)
+        sys.exit(1)
+        \"
+      "
+    restart: unless-stopped
+    networks:
+      - sysconflict-db
+
+networks:
+  sysconflict-db:
+    driver: bridge
+
+volumes:
+  pgdata:

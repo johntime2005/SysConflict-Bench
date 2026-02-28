@@ -1,0 +1,592 @@
+{
+  "snapshot_time": "2026-02-28T03:38:39.767018+00:00",
+  "conflicts": [
+    {
+      "type": "port_collision",
+      "port": 3702,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "172.19.0.1"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "239.255.255.250"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "192.168.5.32"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "239.255.255.250"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "198.18.0.1"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "239.255.255.250"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::ac2d:7fff:fe34:d4a1]%veth9c99b55"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%veth9c99b55"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::3934:49ce:58af:be59]%wlp0s20f3"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%wlp0s20f3"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::ea6d:9600:863b:ee86]%Meta"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%Meta"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::2883:9fff:fe2c:f96]%veth3958051"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%veth3958051"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::5410:c2ff:fea6:c601]%vethe695e8c"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%vethe695e8c"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[fe80::bc92:63ff:fe1c:5dfe]%vethcbb9004"
+        },
+        {
+          "pid": 868150,
+          "name": "wsdd",
+          "bind": "[ff02::c]%vethcbb9004"
+        }
+      ],
+      "diagnosis": "Port 3702 has 18 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 5353,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": 1975538,
+          "name": "chrome",
+          "bind": "224.0.0.251"
+        },
+        {
+          "pid": 1975538,
+          "name": "chrome",
+          "bind": "224.0.0.251"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 5353 has 4 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 5355,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 5355 has 4 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 39154,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "172.19.0.1%if15"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "192.168.5.32%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "198.18.0.1%Meta"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[240e:3b6:c4f:1e04:34f2:2fb0:dab3:200e]%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[fdfe:dcba:9876::1]%Meta"
+        }
+      ],
+      "diagnosis": "Port 39154 has 5 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 41641,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 41641 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 9993,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "172.19.0.1%if15"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "192.168.5.32%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "198.18.0.1%Meta"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[240e:3b6:c4f:1e04:34f2:2fb0:dab3:200e]%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[fdfe:dcba:9876::1]%Meta"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "*"
+        }
+      ],
+      "diagnosis": "Port 9993 has 7 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 53,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.54"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.53%lo"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.54"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.53%lo"
+        }
+      ],
+      "diagnosis": "Port 53 has 4 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 323,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.1"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::1]"
+        }
+      ],
+      "diagnosis": "Port 323 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 50686,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "172.19.0.1%if15"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "192.168.5.32%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "198.18.0.1%Meta"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[240e:3b6:c4f:1e04:34f2:2fb0:dab3:200e]%wlp0s20f3"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[fdfe:dcba:9876::1]%Meta"
+        }
+      ],
+      "diagnosis": "Port 50686 has 5 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 7897,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "*"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "*"
+        }
+      ],
+      "diagnosis": "Port 7897 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 443,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "100.118.123.11"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[fd7a:115c:a1e0::8f39:7b0b]"
+        }
+      ],
+      "diagnosis": "Port 443 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 5433,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 5433 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 631,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "127.0.0.1"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::1]"
+        }
+      ],
+      "diagnosis": "Port 631 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 6199,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 6199 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "port_collision",
+      "port": 6334,
+      "severity": "critical",
+      "processes": [
+        {
+          "pid": null,
+          "name": null,
+          "bind": "0.0.0.0"
+        },
+        {
+          "pid": null,
+          "name": null,
+          "bind": "[::]"
+        }
+      ],
+      "diagnosis": "Port 6334 has 2 listeners — bind conflict imminent"
+    },
+    {
+      "type": "restart_loop",
+      "severity": "critical",
+      "container": "sysconflict-nginx",
+      "exit_code": 1,
+      "error": "",
+      "diagnosis": "Container 'sysconflict-nginx' is in a restart loop (exit_code=1)"
+    },
+    {
+      "type": "health_check_failure",
+      "severity": "warning",
+      "container": "sysconflict-nginx",
+      "diagnosis": "Container 'sysconflict-nginx' health check is failing"
+    }
+  ],
+  "failing_containers": [
+    {
+      "name": "sysconflict-nginx",
+      "image": "nginx:1.25-alpine",
+      "status": "restarting",
+      "exit_code": 1,
+      "restarting": true,
+      "host_pid": 0,
+      "restart_policy": "unless-stopped",
+      "entrypoint": [
+        "/bin/sh",
+        "/docker-entrypoint.sh"
+      ],
+      "relevant_env": {}
+    }
+  ],
+  "port_map": {
+    "tcp:443": {
+      "pid": null,
+      "process": null,
+      "bind": "[fd7a:115c:a1e0::8f39:7b0b]"
+    },
+    "tcp:37759": {
+      "pid": null,
+      "process": null,
+      "bind": "198.18.0.1"
+    },
+    "tcp:4310": {
+      "pid": 1946842,
+      "process": "qq",
+      "bind": "127.0.0.1"
+    },
+    "tcp:4301": {
+      "pid": 1946842,
+      "process": "qq",
+      "bind": "127.0.0.1"
+    },
+    "tcp:5037": {
+      "pid": 3283584,
+      "process": "adb",
+      "bind": "127.0.0.1"
+    },
+    "tcp:5355": {
+      "pid": null,
+      "process": null,
+      "bind": "[::]"
+    },
+    "tcp:5433": {
+      "pid": null,
+      "process": null,
+      "bind": "[::]"
+    },
+    "tcp:631": {
+      "pid": null,
+      "process": null,
+      "bind": "[::1]"
+    },
+    "tcp:33331": {
+      "pid": 2856077,
+      "process": "clash-verge",
+      "bind": "127.0.0.1"
+    },
+    "tcp:6199": {
+      "pid": null,
+      "process": null,
+      "bind": "[::]"
+    },
+    "tcp:6334": {
+      "pid": null,
+      "process": null,
+      "bind": "[::]"
+    },
+    "tcp:4001": {
+      "pid": 1946842,
+      "process": "qq",
+      "bind": "127.0.0.1"
+    },
+    "tcp:9993": {
+      "pid": null,
+      "process": null,
+      "bind": "*"
+    },
+    "tcp:27500": {
+      "pid": null,
+      "process": null,
+      "bind": "0.0.0.0"
+    },
+    "tcp:53": {
+      "pid": null,
+      "process": null,
+      "bind": "127.0.0.53%lo"
+    },
+    "tcp:46149": {
+      "pid": null,
+      "process": null,
+      "bind": "100.118.123.11"
+    },
+    "tcp:9210": {
+      "pid": 1946842,
+      "process": "qq",
+      "bind": "127.0.0.1"
+    },
+    "tcp:38477": {
+      "pid": 3582040,
+      "process": "java",
+      "bind": "[::ffff:127.0.0.1]"
+    },
+    "tcp:33039": {
+      "pid": 2202799,
+      "process": "java",
+      "bind": "[::ffff:127.0.0.1]"
+    },
+    "tcp:7897": {
+      "pid": null,
+      "process": null,
+      "bind": "*"
+    },
+    "tcp:8317": {
+      "pid": 3163236,
+      "process": "cli-proxy-api",
+      "bind": "*"
+    },
+    "tcp:9090": {
+      "pid": 1355,
+      "process": "node /home/john",
+      "bind": "*"
+    },
+    "tcp:65208": {
+      "pid": null,
+      "process": null,
+      "bind": "[fd7a:115c:a1e0::8f39:7b0b]"
+    },
+    "tcp:34867": {
+      "pid": null,
+      "process": null,
+      "bind": "[fdfe:dcba:9876::1]"
+    }
+  }
+}
